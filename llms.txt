@@ -1,0 +1,27 @@
+# Piotr Kmiecik
+
+> Unreal Engine C++ gameplay and UI programmer based in Kraków, Poland. 6 years of commercial C++ in Unreal (Unreal experience since 2016, gamedev since 2013). Shipped three open-world simulation games at Simteract on PC and consoles. Previously a game artist on four shipped titles.
+
+## Availability
+Open to remote roles and freelance projects worldwide; open to hybrid work in the Kraków area, Poland.
+
+## Skills
+- Stack: C++, Blueprints
+- Engine: Unreal Engine 4 / 5, Gameplay Framework, Slate, UMG, CommonUI, MVVM, Enhanced Input
+- Platforms: PC, Xbox, PlayStation 4/5, Nintendo Switch
+- Tools: Rider, Visual Studio, Unity Version Control (Plastic SCM), Jira, Blender, Photoshop, Spriter Pro
+- Spoken languages: Polish (native), English (professional working proficiency)
+
+## Shipped programming work (Simteract)
+- Bus Simulator 27 (2026): vehicle simulation, map and GPS navigation (Slate / MVVM), management UI, input and peripherals, HUD. [Steam](https://store.steampowered.com/app/2397320/Bus_Simulator_27/)
+- Taxi Life: A City Driving Simulator (2024): front-end and meta, garage and customization UI, vehicle cockpit, company and economy UI. [Steam](https://store.steampowered.com/app/1351240/Taxi_Life_A_City_Driving_Simulator/)
+- Train Life: A Railway Simulator (2021): gameplay systems, HUD, UI and menus, world map, tools. [Steam](https://store.steampowered.com/app/1330660/Train_Life_A_Railway_Simulator/)
+
+## Earlier work as 2D artist
+BattleRise: Kingdom of Champions (2023), Persian Nights 2: The Moonlight Veil (2020), Enigmatis 3: The Shadow of Karkhala (2016), Nightmares from the Deep (2016); unreleased: Tale of the Roses: Legacy of the Thorn (beta), Insection, Sekko: Aerovictus.
+
+## Links
+- Portfolio: https://peterkmiecik.github.io/
+- LinkedIn: https://www.linkedin.com/in/piotr-kmiecik-1a9a13165
+- GitHub: https://github.com/PeterKmiecik
+- ArtStation: https://www.artstation.com/peterkmiecik
